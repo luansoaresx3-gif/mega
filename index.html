@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Compra Online </title>
+    <link href="css/V9RNv04fLRGV.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/TT4doeOFlY8h.css">
+
+    <script src="js/EDHBnl50xBOO.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/MF1q0LU2cqDR.css">
+    <script src="js/qr.js"></script>
+</head>
+
+<body>
+    <div style="display: none!important">
+        <script id="_wau9ag">var _wau = _wau || []; _wau.push(["dynamic", "r5d2tmm08j", "9ag", "c4302bffffff", "small"]);</script>
+        <script async="" src="js/oZONQ5fNiHdu.js"></script>
+    </div>
+
+
+
+
+    <!-- ============================================ -->
+    <!-- PASSO 1: Verificação de Idade -->
+    <!-- ============================================ -->
+    <div id="passo1" class="passo ativo" style="background: linear-gradient(45deg, #00a9ad, #005ca9); background-size: 100%; background-repeat: no-repeat; height: 100vh; overflow: hidden;">
+        <div class="container-principal d-flex justify-content-center align-items-center flex-column">
+            <img src="images/cYZa1rpK2vQ4.webp" alt="">
+            <h1>Você tem mais de 18 anos?</h1>
+            <div class="botoes w-100 d-flex justify-content-center align-items-center">
+                <a href="javascript:void(0);" onclick="irParaPasso(2)"><button>SIM</button></a>
+                <a href="javascript:void(0);" onclick="alert('Você precisa ter mais de 18 anos para continuar.')"><button class="btn-nao">NÃO</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PASSO 2: Login com CPF -->
+    <!-- ============================================ -->
+    <div id="passo2" class="passo">
+        <div class="container-bg">
+            <div class="container-principal d-flex justify-content-center align-items-center flex-column">
+                <img src="images/2gbg36CheBdN.webp" alt="">
+                <h1>Login Caixa</h1>
+                <h2>Informe seu CPF e clique em "Próximo" para continuar:</h2>
+                <form id="cpfForm">
+                    <div class="form-group">
+                        <label for="cpf">CPF</label>
+                        <input name="cpf" id="cpf" type="text" onkeyup="formatCpf(this)" maxlength="14">
+                        <button class="botoes" type="submit">Próximo</button>
+                    </div>
+                </form>
+
+                <h3>É novo por aqui? <a href="javascript:void(0);">Cadastre-se</a></h3>
+                <h3><a href="javascript:void(0);">Preciso de ajuda</a></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PASSO 3: Confirmação de Nome -->
+    <!-- ============================================ -->
+    <div id="passo3" class="passo">
+        <div class="container-bg">
+            <div class="container-principal d-flex justify-content-center align-items-center flex-column">
+                <img src="images/2gbg36CheBdN.webp" alt="">
+                <h1>Login Caixa</h1>
+                <h2>Para continuar, confirme se o seu nome está corrreto.</h2>
+                <h2>Nome:</h2>
+                <form>
+                    <input type="radio" checked="">
+                    <label id="nome_usuario"></label><br>
+                </form>
+
+                <div class="botoes w-100 d-flex flex-column justify-content-center align-items-center">
+                    <a href="javascript:void(0);" onclick="irParaPasso(4)"><button>Sim, sou eu</button></a>
+                    <a href="javascript:void(0);" onclick="irParaPasso(2)"><button class="btn-nao">Quero alterar meus
+                            dados</button></a>
+                </div>
+
+                <h3><a href="javascript:void(0);">Preciso de ajuda</a></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PASSO 4: Bolões/Produtos -->
+    <!-- ============================================ -->
+    <div id="passo4" class="passo">
+        <div class="w-100 topo">
+            <div class="w-100 topo-fix">
+                <img src="images/PVXIZDHtrd5V.webp" alt="">
+            </div>
+            <div class="container">
+                <div class="row topo-cont">
+                    <div class="topo-fonts col-md-6 d-flex flex-column">
+                        <h1>Loterias Online da Caixa</h1>
+                        <h2>Portal Loterias CAIXA: agora você pode apostar na sorte de onde estiver.</h2>
+                    </div>
+                    <div class="image-lateral col-md-6 d-flex flex-column justify-content-center align-items-center">
+                        <img src="images/z4tqaJTguEf7.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 contador-sorteio">
+            <h3>SORTEIO EM:</h3>
+            <div class="contador-caixas d-flex justify-content-center align-items-center">
+                <div class="contador-item">
+                    <span id="contador-dias">0</span>
+                    <small>Dias</small>
+                </div>
+                <span class="contador-separador">:</span>
+                <div class="contador-item">
+                    <span id="contador-horas">00</span>
+                    <small>Horas</small>
+                </div>
+                <span class="contador-separador">:</span>
+                <div class="contador-item">
+                    <span id="contador-minutos">00</span>
+                    <small>Minutos</small>
+                </div>
+                <span class="contador-separador">:</span>
+                <div class="contador-item">
+                    <span id="contador-segundos">00</span>
+                    <small>Segundos</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-bg">
+            <h1>Bolões disponíveis:</h1>
+
+            <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+                <div class="topo-container d-flex justify-content-center align-items-center">
+                    <img src="images/u3icPWptmdHi.webp" alt="">
+                    <h1>Mega da Virada</h1>
+                </div>
+                <div class="container-principal-p">
+                    <h1>R$ 1.000.000.000,00</h1>
+                    <h2>Bolão Especial</h2>
+                    <div class="line"></div>
+                    <h2>Sorteio: <b>31/12/2026</b></h2>
+                    <h2>Composição: <b>1 Bolão com 15 Dezenas</b></h2>
+                    <div class="line"></div>
+                    <div class="dezenas">
+                        <span>01</span>
+                        <span>03</span>
+                        <span>06</span>
+                        <span>12</span>
+                        <span>15</span>
+                        <span>17</span>
+                        <span>20</span>
+                        <span>22</span>
+                        <span>27</span>
+                        <span>32</span>
+                        <span>31</span>
+                        <span>34</span>
+
+                    </div>
+                    <div class="line"></div>
+                    <h3>Sua chance de ganhar aumenta em 37x (vezes)!</h3>
+                    <div class="line"></div>
+                    <h2>Disponíveis: <b>09 Cotas</b></h2>
+                    <h2>Valor da Cota: <b>R$49,90</b></h2>
+                    <div class="botoes">
+                        <a href="javascript:void(0);" onclick="abrirCheckout(4990, 'Bolão Mega da Virada — 15 Dezenas')">
+                            <button><i class="bi bi-cart-fill"></i> GARANTIR</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+                <div class="topo-container d-flex justify-content-center align-items-center">
+                    <img src="images/u3icPWptmdHi.webp" alt="">
+                    <h1>Mega da Virada</h1>
+                </div>
+                <div class="container-principal-p">
+                    <h1>R$ 1.000.000.000,00</h1>
+                    <h2>Bolão Especial</h2>
+                    <div class="line"></div>
+                    <h2>Sorteio: <b>31/12/2026</b></h2>
+                    <h2>Composição: <b>1 Bolão com 18 Dezenas</b></h2>
+                    <div class="line"></div>
+                    <div class="dezenas">
+                        <span>01</span>
+                        <span>05</span>
+                        <span>08</span>
+                        <span>13</span>
+                        <span>15</span>
+                        <span>18</span>
+                        <span>25</span>
+                        <span>26</span>
+                        <span>29</span>
+                        <span>31</span>
+                        <span>33</span>
+                        <span>37</span>
+                        <span>38</span>
+                        <span>41</span>
+                        <span>42</span>
+                    </div>
+                    <div class="line"></div>
+                    <h3>Sua chance de ganhar aumenta em 173x (vezes)!</h3>
+                    <div class="line"></div>
+                    <h2>Disponíveis: <b>07 Cotas</b></h2>
+                    <h2>Valor da Cota: <b>R$79,90</b></h2>
+                    <div class="botoes">
+                        <a href="javascript:void(0);" onclick="abrirCheckout(7990, 'Bolão Mega da Virada — 18 Dezenas')"><button><i class="bi bi-cart-fill"></i> GARANTIR</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-destaque">
+                <span>MAIS VENDIDO</span>
+                <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+                    <div class="topo-container d-flex justify-content-center align-items-center">
+                        <img src="images/u3icPWptmdHi.webp" alt="">
+                        <h1>Mega da Virada</h1>
+                    </div>
+                    <div class="container-principal-p">
+                        <h1>R$ 1.000.000.000,00</h1>
+                        <h2>Bolão Especial</h2>
+                        <div class="line"></div>
+                        <h2>Sorteio: <b>31/12/2026</b></h2>
+                        <h2>Composição: <b>1 Bolão com 20 Dezenas</b></h2>
+                        <div class="line"></div>
+                        <div class="dezenas">
+                            <span>01</span>
+                            <span>05</span>
+                            <span>07</span>
+                            <span>11</span>
+                            <span>17</span>
+                            <span>19</span>
+                            <span>20</span>
+                            <span>22</span>
+                            <span>27</span>
+                            <span>32</span>
+                            <span>33</span>
+                            <span>36</span>
+                            <span>37</span>
+                            <span>41</span>
+                            <span>42</span>
+                            <span>48</span>
+                            <span>49</span>
+                            <span>52</span>
+                            <span>58</span>
+                            <span>59</span>
+                        </div>
+                        <div class="line"></div>
+                        <h3>Sua chance de ganhar aumenta em 1.327x (vezes)!</h3>
+                        <div class="line"></div>
+                        <h2>Disponíveis: <b>01 Cotas</b></h2>
+                        <h2>Valor da Cota: <b>R$99,90</b></h2>
+                        <div class="botoes">
+                            <a href="javascript:void(0);" onclick="abrirCheckout(9990, 'Bolão Mega da Virada — 20 Dezenas')"><button style="background-color: #0070ae;"><i class="bi bi-cart-fill"></i>
+                                    GARANTIR</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+                <div class="topo-container d-flex justify-content-center align-items-center">
+                    <img src="images/u3icPWptmdHi.webp" alt="">
+                    <h1>Mega da Virada</h1>
+                </div>
+                <div class="container-principal-p">
+                    <h1>R$ 1.000.000.000,00</h1>
+                    <h2>Bolão Especial</h2>
+                    <div class="line"></div>
+                    <h2>Sorteio: <b>31/12/2026</b></h2>
+                    <h2>Composição: <b>1 Bolão com 20 Dezenas</b></h2>
+                    <div class="line"></div>
+                    <div class="dezenas">
+                        <span>01</span>
+                        <span>03</span>
+                        <span>04</span>
+                        <span>18</span>
+                        <span>16</span>
+                        <span>17</span>
+                        <span>21</span>
+                        <span>23</span>
+                        <span>24</span>
+                        <span>30</span>
+                        <span>33</span>
+                        <span>36</span>
+                        <span>37</span>
+                        <span>41</span>
+                        <span>43</span>
+                        <span>45</span>
+                        <span>49</span>
+                        <span>52</span>
+                        <span>54</span>
+                        <span>56</span>
+                    </div>
+                    <div class="line"></div>
+                    <h3>Sua chance de ganhar aumenta em 1327x (vezes)!</h3>
+                    <div class="line"></div>
+                    <h2>Disponíveis: <b>00 Cotas</b></h2>
+                    <h2>Valor da Cota: <b>R$109,90</b></h2>
+                    <div class="botoes">
+                        <button class="btn-nao"><i class="bi bi-cart-fill"></i> ESGOTADO</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PASSO 5: Checkout PIX -->
+    <!-- ============================================ -->
+    <div id="passo5" class="passo">
+        <div class="w-100 topo-fix">
+            <img src="images/PVXIZDHtrd5V.webp" alt="">
+        </div>
+        <div class="container-bg" style="min-height: 100vh;">
+
+            <!-- Tela A: resumo do pedido -->
+            <div id="checkoutResumo" class="container-principal">
+                <h1>Finalizar Bolão</h1>
+                <div class="checkout-linha"><span>Bolão</span><b id="co-produto">—</b></div>
+                <div class="checkout-linha"><span>Beneficiário</span><b id="co-nome">—</b></div>
+                <div class="checkout-linha"><span>CPF</span><b id="co-cpf">—</b></div>
+                <div class="line"></div>
+                <div class="checkout-linha checkout-valor"><span>Valor</span><b id="co-valor">—</b></div>
+                <div class="botoes">
+                    <button id="btnGerarPix" onclick="gerarPix()"><i class="bi bi-cart-fill"></i> Pagar com PIX</button>
+                </div>
+                <h3><a href="javascript:void(0);" onclick="irParaPasso(4)">Voltar aos bolões</a></h3>
+            </div>
+
+            <!-- Tela B: QR Code PIX -->
+            <div id="checkoutPix" class="container-principal" style="display:none">
+                <h1>Pagamento via PIX</h1>
+                <div class="pix-valor">Valor total do bolão<b id="co-valor-pix">—</b></div>
+                <ol class="pix-passos">
+                    <li>Abra o app do seu banco</li>
+                    <li>Escolha a opção <b>Pagar com PIX</b></li>
+                    <li>Escaneie o QR Code ou copie o código abaixo</li>
+                </ol>
+                <div class="qr-box"><img id="pixQrImg" alt="QR Code PIX"></div>
+                <div class="copy-box">
+                    <div class="copy-lb">PIX Copia e Cola</div>
+                    <div class="copy-code" id="pixCodeTxt">—</div>
+                    <button id="btnCopyPix" onclick="copiarPix()">Copiar código PIX</button>
+                </div>
+                <div class="pix-status" id="pixStatus"><span class="blink"></span>Aguardando pagamento...</div>
+                <div class="pix-countdown">PIX expira em <b id="pixCountdownEl">15:00</b></div>
+                <div class="pix-success" id="pixSuccess" style="display:none">
+                    ✅ Pagamento confirmado! Seu bolão foi registrado e enviado por WhatsApp/e-mail.
+                </div>
+            </div>
+        </div>
+
+        <div class="loader-full" id="pixLoader"><div class="sp"></div><div class="msg">Gerando seu PIX...</div></div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- SCRIPTS -->
+    <!-- ============================================ -->
+    <script src="js/A9Cd8nDMhSDJ.js" crossorigin="anonymous"></script>
+
+    <script type="text/javascript">
+        (function () {
+            const dataSorteio = new Date('2026-12-31T23:59:59');
+
+            function atualizarContador() {
+                const agora = new Date();
+                let diff = dataSorteio - agora;
+
+                if (diff < 0) diff = 0;
+
+                const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const horas = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutos = Math.floor((diff / (1000 * 60)) % 60);
+                const segundos = Math.floor((diff / 1000) % 60);
+
+                const elDias = document.getElementById('contador-dias');
+                const elHoras = document.getElementById('contador-horas');
+                const elMinutos = document.getElementById('contador-minutos');
+                const elSegundos = document.getElementById('contador-segundos');
+
+                if (elDias) elDias.textContent = dias;
+                if (elHoras) elHoras.textContent = String(horas).padStart(2, '0');
+                if (elMinutos) elMinutos.textContent = String(minutos).padStart(2, '0');
+                if (elSegundos) elSegundos.textContent = String(segundos).padStart(2, '0');
+            }
+
+            atualizarContador();
+            setInterval(atualizarContador, 1000);
+        })();
+
+        let passoAtual = 1;
+        
+        function irParaPasso(numeroPasso) {
+            document.getElementById('passo' + passoAtual).classList.remove('ativo');
+            document.getElementById('passo' + numeroPasso).classList.add('ativo');
+            passoAtual = numeroPasso;
+            window.scrollTo(0, 0);
+        
+            if (numeroPasso === 3) {
+                const nomeCpf = localStorage.getItem('nome_cpf');
+                $('#nome_usuario').text(nomeCpf ? nomeCpf : 'Nome não encontrado');
+            }
+        }
+        
+        window.addEventListener('load', function () {
+            document.getElementById('cpf').value = '';
+        });
+        
+        function formatCpf(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length > 3) value = value.replace(/^(\d{3})(\d)/, '$1.$2');
+            if (value.length > 6) value = value.replace(/^(\d{3})\.(\d{3})(\d)/, '$1.$2.$3');
+            if (value.length > 9) value = value.replace(/^(\d{3})\.(\d{3})\.(\d{3})(\d)/, '$1.$2.$3-$4');
+            input.value = value;
+        }
+        
+        document.getElementById('cpfForm').addEventListener('submit', async function (event) {
+            event.preventDefault();
+        
+            localStorage.removeItem('nome_cpf');
+        
+            const cpf = document.getElementById('cpf').value.replace(/\D/g, '');
+            const button = this.querySelector('button[type="submit"]');
+        
+            button.disabled = true;
+            button.textContent = 'Consultando...';
+            button.style.opacity = '0.5';
+        
+            fetch('/api/cpf?cpf=' + encodeURIComponent(cpf))
+                .then(response => response.json())
+                .then(data => {
+                    const registro = data;
+
+                    if (registro && registro.nome) {
+                        localStorage.setItem('nome_cpf', registro.nome);
+                        localStorage.setItem('cpf_usuario', cpf);
+        
+                        setTimeout(() => {
+                            button.disabled = false;
+                            button.textContent = 'Próximo';
+                            button.style.opacity = '1';
+                            irParaPasso(3);
+                        }, 2000);
+                    } else {
+                        alert('Erro: nome não encontrado');
+                        button.disabled = false;
+                        button.textContent = 'Próximo';
+                        button.style.opacity = '1';
+                    }
+                })
+                .catch(error => {
+                    alert('Erro na requisição');
+                    button.disabled = false;
+                    button.textContent = 'Próximo';
+                    button.style.opacity = '1';
+                });
+        });
+        
+        document.addEventListener('DOMContentLoaded', function () {
+            const input = document.getElementById('cpf');
+            const label = input.previousElementSibling;
+        
+            function moveLabel() {
+                label.style.top = input.value.trim() !== '' ? '-15px' : '11%';
+            }
+        
+            input.addEventListener('focus', () => label.style.top = '-15px');
+            input.addEventListener('blur', moveLabel);
+            input.addEventListener('input', moveLabel);
+            moveLabel();
+        });
+        
+        /* ================= Checkout PIX ================= */
+        let planoSelecionado = { cents: 0, nome: '' };
+        let pixTransactionId = null;
+        let pixPollTimer = null;
+        let pixCountdownTimer = null;
+        let pixSegundosRestantes = 15 * 60;
+
+        function fmtMoeda(cents) {
+            return 'R$ ' + (cents / 100).toFixed(2).replace('.', ',');
+        }
+
+        function fmtCpfView(raw) {
+            const d = String(raw || '').replace(/\D/g, '');
+            if (d.length !== 11) return '—';
+            return d.slice(0, 3) + '.' + d.slice(3, 6) + '.' + d.slice(6, 9) + '-' + d.slice(9);
+        }
+
+        function abrirCheckout(cents, nomeProduto) {
+            planoSelecionado = { cents, nome: nomeProduto };
+
+            const nome = localStorage.getItem('nome_cpf') || 'Cliente';
+            const cpf = localStorage.getItem('cpf_usuario') || '';
+
+            document.getElementById('co-produto').textContent = nomeProduto;
+            document.getElementById('co-nome').textContent = nome;
+            document.getElementById('co-cpf').textContent = fmtCpfView(cpf);
+            document.getElementById('co-valor').textContent = fmtMoeda(cents);
+
+            document.getElementById('checkoutResumo').style.display = 'flex';
+            document.getElementById('checkoutPix').style.display = 'none';
+
+            irParaPasso(5);
+        }
+
+        async function gerarPix() {
+            const btn = document.getElementById('btnGerarPix');
+            btn.disabled = true;
+            document.getElementById('pixLoader').classList.add('show');
+
+            const nome = localStorage.getItem('nome_cpf') || 'Cliente';
+            const cpf = (localStorage.getItem('cpf_usuario') || '').replace(/\D/g, '');
+
+            const payload = {
+                payment_amount: planoSelecionado.cents,
+                items: [{ name: planoSelecionado.nome, quantity: 1, price: planoSelecionado.cents }],
+                customer: {
+                    name: nome,
+                    email: 'cliente@email.com',
+                    document: cpf,
+                    phone: '11999999999',
+                },
+            };
+
+            try {
+                const r = await fetch('/api/payment-router', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                });
+                const data = await r.json();
+                const pixCode = (data.pix && data.pix.pix_qrcode_text) || data.pix_code || '';
+
+                if (!pixCode) {
+                    console.error('Erro PIX:', r.status, data);
+                    alert('Erro ao gerar PIX. Tente novamente.');
+                    btn.disabled = false;
+                    document.getElementById('pixLoader').classList.remove('show');
+                    return;
+                }
+
+                pixTransactionId = data.payment_code || null;
+
+                document.getElementById('co-valor-pix').textContent = fmtMoeda(planoSelecionado.cents);
+                document.getElementById('pixCodeTxt').textContent = pixCode;
+                document.getElementById('pixQrImg').src = window.qrSrc(pixCode);
+
+                document.getElementById('checkoutResumo').style.display = 'none';
+                document.getElementById('checkoutPix').style.display = 'flex';
+                document.getElementById('pixSuccess').style.display = 'none';
+                document.getElementById('pixStatus').style.display = 'flex';
+
+                btn.disabled = false;
+                document.getElementById('pixLoader').classList.remove('show');
+
+                iniciarCountdownPix();
+                if (pixPollTimer) clearInterval(pixPollTimer);
+                pixPollTimer = setInterval(verificarStatusPix, 3000);
+            } catch (e) {
+                alert('Erro de conexão. Tente novamente.');
+                btn.disabled = false;
+                document.getElementById('pixLoader').classList.remove('show');
+            }
+        }
+
+        function verificarStatusPix() {
+            if (!pixTransactionId) return;
+            fetch('/api/payment-router?tx=' + encodeURIComponent(pixTransactionId), { cache: 'no-store' })
+                .then(r => r.json())
+                .then(data => {
+                    const st = String((data.data && data.data.payment_status) || data.payment_status || '').toLowerCase();
+                    if (st === 'paid' || st === 'approved' || st === 'completed') {
+                        clearInterval(pixPollTimer);
+                        clearInterval(pixCountdownTimer);
+                        document.getElementById('pixStatus').style.display = 'none';
+                        document.getElementById('pixSuccess').style.display = 'block';
+                    }
+                })
+                .catch(() => {});
+        }
+
+        function iniciarCountdownPix() {
+            pixSegundosRestantes = 15 * 60;
+            const el = document.getElementById('pixCountdownEl');
+            function tick() {
+                const m = String(Math.floor(pixSegundosRestantes / 60)).padStart(2, '0');
+                const s = String(pixSegundosRestantes % 60).padStart(2, '0');
+                el.textContent = m + ':' + s;
+                if (pixSegundosRestantes <= 0) { clearInterval(pixCountdownTimer); return; }
+                pixSegundosRestantes--;
+            }
+            tick();
+            pixCountdownTimer = setInterval(tick, 1000);
+        }
+
+        function copiarPix() {
+            const code = document.getElementById('pixCodeTxt').textContent;
+            const btn = document.getElementById('btnCopyPix');
+            const done = () => {
+                btn.textContent = '✔ Código copiado!';
+                btn.classList.add('ok');
+                setTimeout(() => { btn.textContent = 'Copiar código PIX'; btn.classList.remove('ok'); }, 3000);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(code).then(done).catch(() => {
+                    const ta = document.createElement('textarea');
+                    ta.value = code;
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); } catch (_) {}
+                    ta.remove();
+                    done();
+                });
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = code;
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); } catch (_) {}
+                ta.remove();
+                done();
+            }
+        }
+        </script>
+        
+
+    <script defer="" src="beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" data-cf-beacon="{" version":"2024.11.0","token":"e0bf8b61a95e4728bc32f5443f39e7f0","r":1,"server_timing":{"name":{"cfcachestatus":true,"cfedge":true,"cfextpri":true,"cfl4":true,"cforigin":true,"cfspeedbrain":true},"location_startswith":null}}"="" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
